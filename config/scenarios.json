@@ -1,0 +1,40 @@
+{
+  "scenarios": [
+    {
+      "name": "Giao thông vừa",
+      "grid_size": 500,
+      "steps": 1000,
+      "arrival_rate": 0.22,
+      "initial_density": 0.08,
+      "seed": 42,
+      "north_south_green_ticks": 30,
+      "east_west_green_ticks": 30,
+      "max_speed": 5,
+      "random_slowdown_probability": 0.1
+    },
+    {
+      "name": "Giờ cao điểm",
+      "grid_size": 500,
+      "steps": 1500,
+      "arrival_rate": 0.42,
+      "initial_density": 0.16,
+      "seed": 2026,
+      "north_south_green_ticks": 40,
+      "east_west_green_ticks": 30,
+      "max_speed": 5,
+      "random_slowdown_probability": 0.1
+    },
+    {
+      "name": "Giao thông thưa",
+      "grid_size": 500,
+      "steps": 800,
+      "arrival_rate": 0.08,
+      "initial_density": 0.02,
+      "seed": 7,
+      "north_south_green_ticks": 25,
+      "east_west_green_ticks": 25,
+      "max_speed": 5,
+      "random_slowdown_probability": 0.1
+    }
+  ]
+}
